@@ -1,28 +1,8 @@
 {
  "source": "U.S. Energy Information Administration (EIA), series RBRTE",
  "unit": "USD per barrel",
- "fetched_at": "2026-12-09T08:18:42Z",
+ "fetched_at": "2026-12-10T23:04:23Z",
  "series": [
-  {
-   "date": "2024-07-23",
-   "value": 82.2
-  },
-  {
-   "date": "2024-07-24",
-   "value": 83.01
-  },
-  {
-   "date": "2024-07-25",
-   "value": 82.58
-  },
-  {
-   "date": "2024-07-26",
-   "value": 81.35
-  },
-  {
-   "date": "2024-07-29",
-   "value": 80.94
-  },
   {
    "date": "2024-07-30",
    "value": 79.26
@@ -2402,6 +2382,26 @@
   {
    "date": "2026-12-01",
    "value": 98.28
+  },
+  {
+   "date": "2026-12-02",
+   "value": 101.81
+  },
+  {
+   "date": "2026-12-03",
+   "value": 99.52
+  },
+  {
+   "date": "2026-12-04",
+   "value": 96.89
+  },
+  {
+   "date": "2026-12-07",
+   "value": 95.19
+  },
+  {
+   "date": "2026-12-08",
+   "value": 101.36
   }
  ]
 }
