@@ -1,7 +1,7 @@
 {
  "source": "U.S. Energy Information Administration (EIA), series RBRTE",
  "unit": "USD per barrel",
- "fetched_at": "2026-12-17T13:25:45Z",
+ "fetched_at": "2026-12-18T12:59:03Z",
  "series": [
   {
    "date": "2024-08-06",
